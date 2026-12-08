@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<head>
+    <style>
+        /* Fonts --------------------------------------------------- */
+
+        @font-face {
+            font-family: Pelagiad;
+            src: url("fonts/Pelagiad.ttf");
+        }
+
+        /* Body --------------------------------------------------- */
+
+        body {
+            background: linear-gradient(to bottom, #aaabbf 50px, #aaabbf, #ddddee 400px, #ddddee, #888aee);
+            font-family: sans-serif;
+        }
+
+        h1 {
+            padding: 10px;
+            margin-top: 10px;
+
+            font-size: 42px;
+        }
+
+        .main {
+            margin: 0 auto;
+            padding: 0;
+            width: 900px;
+            height: 100vh;
+            background: repeating-linear-gradient( -45deg, #e9e9e9, #e9e9e9 24px, #e5e5e5 24px, #e5e5e5 48px );
+        }
+
+        /* Banner & Nav --------------------------------------------------- */
+
+        #banner {
+            margin: 0 auto;
+            padding: 0;
+            width: 900px;
+            height: 150px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+
+            margin: 0 auto;
+            margin-top: -4px;
+            padding: 0;
+            width: 900px;
+            height: 32px;
+
+            background: linear-gradient(to bottom, #aaa, #ccc);
+            box-sizing: border-box;
+            border-style: solid;
+            border-width: 2px;
+            border-color: #999;
+            list-style-type: none;
+        }
+
+        #navitem {
+            margin: 0 auto;
+            height: 28px;
+            line-height: 28px;
+            font-size: 20px;
+        }
+
+        /* Build --------------------------------------------------- */
+
+        .build {
+            margin: 0 auto;
+
+            width: 800px;
+            height: 400px;
+
+            background: linear-gradient(to bottom, #ededed, #e6e6e6);
+            border-style: solid;
+            border-width: 1px;
+            border-color: #333;
+        }
+
+        .build h2 {
+            margin: 0;
+            padding: 10px;
+            margin-bottom: -5px;
+
+            font-size: 30px;
+            line-height: 32px;
+            
+            color: #333;
+            font-weight: normal;
+            font-family: Pelagiad;
+        }
+
+        .build h3 {
+            margin: 0;
+            padding: 10px;
+
+            font-size: 28px;
+            line-height: 30px;
+
+            color: #555;
+            font-weight: normal;
+            font-family: Pelagiad;
+        }
+
+        .build img {
+            padding: 10px;
+            object-fit: cover;
+            width: 300px;
+            height: 320px;
+        }
+
+        .build ul {
+            margin: 0;
+        }
+
+        .build p {
+            margin: 0;
+            margin-top: 10px;
+        }
+
+        .imgflex {
+            display: flex;
+        }
+
+        .imgflex * {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <img id="banner" src="banner.avif">
+        <ul class="navbar">
+            <li id="navitem">
+                <a>text</a>
+            </li>
+        </ul>
+
+        <h1>Current Build</h1>
+        <!-- Build info -->
+
+        <div class="build">
+            <h2>Oppenheimer J. Simpson</h2>
+            <div class="imgflex">
+                <img src="https://images.uesp.net/a/a5/MW-race-Khajiit.jpg">
+                <div>
+                    <p>
+                        Is a male Khajiit monk determined to be the most devoted
+                        man the Temple has ever seen, but will soon realize that
+                        he is the Nerevarine he so fervently opposed.
+                    </p>
+                    <h3>Specialties</h3>
+                    <ul>
+                        <li>Hand-to-Hand</li>
+                        <li>Unarmored</li>
+                    </ul>
+                    <h3>RP Rules</h3>
+                    <ul>
+                        <li>No use of Imperial Cult services (including Divine Intervention)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Run rules -->
+        <div class="rules">
+            
+        </div>
+    </div>
+</body>
